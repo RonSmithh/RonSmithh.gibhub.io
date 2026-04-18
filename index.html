@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compañia Inmobiliaria Panamá | Encuentra tu hogar ideal</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background: #f4f6f8;
+        }
+
+        header {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+            url('https://via.placeholder.com/1600x600') center/cover;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        nav {
+            background: #1e2a38;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #f1c40f;
+        }
+
+        .container {
+            padding: 40px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            flex: 1 1 calc(33% - 20px);
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 100%;
+        }
+
+        .card h3, .card p {
+            padding: 10px;
+        }
+
+        .services, .team, .testimonials {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .box {
+            flex: 1 1 calc(33% - 20px);
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        .testimonial {
+            font-style: italic;
+        }
+
+        form input, form textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        button {
+            background: #1e2a38;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+        }
+
+        iframe {
+            width: 100%;
+            height: 300px;
+            border: none;
+            margin-top: 20px;
+        }
+
+        footer {
+            background: #1e2a38;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 768px) {
+            .card, .box {
+                flex: 1 1 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Compañia Inmobiliaria Panamá</h1>
+    <p>Propiedades exclusivas en el corazón de Panamá</p>
+</header>
+
+<nav>
+    <a href="#">Inicio</a>
+    <a href="#propiedades">Propiedades</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#equipo">Equipo</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<section class="container" id="propiedades">
+    <h2>Propiedades Destacadas</h2>
+    <div class="grid">
+
+        <div class="card">
+            <img src="apartamento.jpeg">
+            <h3>Apartamento en Ciudad de Panamá</h3>
+            <p>$150,000 - 2 habitaciones</p>
+        </div>
+
+        <div class="card">
+            <img src="casa.jpeg">
+            <h3>Casa en Costa del Este</h3>
+            <p>$320,000 - 4 habitaciones</p>
+        </div>
+
+        <div class="card">
+            <img src="villa.jpeg">
+            <h3>Villa frente al mar</h3>
+            <p>$500,000 - lujo total</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="container" id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="services">
+        <div class="box">Compra de propiedades</div>
+        <div class="box">Venta de inmuebles</div>
+        <div class="box">Asesoría legal y financiera</div>
+    </div>
+</section>
+
+<section class="container" id="equipo">
+    <h2>Nuestro Equipo</h2>
+    <div class="team">
+        <div class="box">
+            <h3>Allan Rodriguez</h3>
+            <p>Agente inmobiliario</p>
+        </div>
+        <div class="box">
+            <h3>Leidi Martinez</h3>
+            <p>Asesora legal</p>
+        </div>
+        <div class="box">
+            <h3>Frank Amador</h3>
+            <p>Consultor financiero</p>
+        </div>
+    </div>
+</section>
+
+<section class="container">
+    <h2>Testimonios</h2>
+    <div class="testimonials">
+        <div class="box testimonial">"Excelente servicio, encontré mi casa ideal."</div>
+        <div class="box testimonial">"Muy profesionales y confiables."</div>
+        <div class="box testimonial">"Recomendados al 100%."</div>
+    </div>
+</section>
+
+<section class="container" id="contacto">
+    <h2>Contáctanos</h2>
+    <form>
+        <input type="text" placeholder="Nombre" required>
+        <input type="email" placeholder="Correo" required>
+        <textarea placeholder="Mensaje"></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+
+    <iframe src="https://maps.google.com/maps?q=panama&t=&z=13&ie=UTF8&iwloc=&output=embed"></iframe>
+</section>
+
+<footer>
+    <p>© 2026 Panamá Luxury Realty | Bienes Raíces en Panamá</p>
+</footer>
+
+</body>
+</html>
